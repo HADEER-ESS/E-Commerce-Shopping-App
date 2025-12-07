@@ -2,6 +2,9 @@
 A client-side e-commerce shopping application built with **React Native**.  
 Users can browse a catalog of products, view details, add items to the cart, and simulate a checkout — all without a backend API by using mock data and local storage.
 
+## App Preview
+[![Watch Demo](https://youtube.com/shorts/wFJ-8PePAdU?feature=share)](https://www.youtube.com/shorts/wFJ-8PePAdU)
+
 # Setup and Run
 ```sh
 # cloning project
